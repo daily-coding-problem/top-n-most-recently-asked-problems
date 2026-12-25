@@ -1,6 +1,6 @@
 # Agent notes
 
-This repository has no hosted CI. Its checks run locally with Bellows, from the repository root in a Flox shell with Node 22:
+This repository has no hosted CI. Bellows is its merge check. With Bellows and Flox installed, commit first, then run this from the repository root before each push or merge; it tests only committed files and starts the Flox environment itself.
 
 ```sh
 bellows verify --repository daily-coding-problem/top-n-most-recently-asked-problems --base origin/main --profile local

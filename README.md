@@ -71,13 +71,15 @@ Once you have the URL, you can obtain the top N most recently asked questions by
 
 ## Test
 
-The repository has no hosted CI. From the repository root, in a [Flox](https://flox.dev/) shell with Node 22, run the local [Bellows](https://github.com/cinderwood-labs/bellows) checks:
+The repository has no hosted CI. Its checks run locally with Bellows, the merge check, which needs Flox and Bellows installed. Without them, from the repository root, run the same checks with Node 22:
 
 ```sh
-bellows verify --repository daily-coding-problem/top-n-most-recently-asked-problems --base origin/main --profile local
+node --check create_leetcode_url.js
+node --check get_top_n_most_recently_asked_problems.js
+node --test
 ```
 
-This checks the syntax of both scripts and runs the Node test suite in `test/`. The LeetCode company list itself needs LeetCode Premium, so no check reads it.
+With Bellows and Flox installed, the same checks run from the repository root with `bellows verify --repository daily-coding-problem/top-n-most-recently-asked-problems --base origin/main --profile local`. It tests only committed changes. The LeetCode company list itself needs LeetCode Premium, so no check reads it.
 
 ## License
 
