@@ -69,6 +69,16 @@ Once you have the URL, you can obtain the top N most recently asked questions by
 5. **View the Results**:
    - The script will extract and display the top N most recently asked questions in a structured format in the console.
 
+## Test
+
+The repository has no hosted CI. From the repository root, in a [Flox](https://flox.dev/) shell with Node 22, run the local [Bellows](https://github.com/cinderwood-labs/bellows) checks:
+
+```sh
+bellows verify --repository daily-coding-problem/top-n-most-recently-asked-problems --base origin/main --profile local
+```
+
+This checks the syntax of both scripts and runs the Node test suite in `test/`. The LeetCode company list itself needs LeetCode Premium, so no check reads it.
+
 ## License
 
 This project is licensed under the [PolyForm Shield License 1.0.0](https://polyformproject.org/licenses/shield/1.0.0/) -- see [LICENSE](LICENSE) for details.
