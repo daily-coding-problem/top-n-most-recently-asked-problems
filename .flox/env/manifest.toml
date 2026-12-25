@@ -1,0 +1,9 @@
+schema-version = "1.12.0"
+
+[install]
+git.pkg-path = "git"
+nodejs.pkg-path = "nodejs_22"
+nodejs.pkg-group = "node"
+
+[options]
+systems = ["aarch64-darwin", "aarch64-linux", "x86_64-linux"]
