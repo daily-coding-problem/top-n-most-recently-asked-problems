@@ -1,9 +1,21 @@
-# Top N Most Recently Asked Problems
+<h1>
+  <img src="brand/logo.svg" width="44" height="44" align="absmiddle" alt=""> Top N Most Recently Asked Problems
+</h1>
 
-[![License: PolyForm Shield 1.0.0](https://img.shields.io/badge/License-PolyForm%20Shield%201.0.0-blue.svg)](https://polyformproject.org/licenses/shield/1.0.0/)
+<p>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="brand/banner.png">
+    <img src="brand/banner.gif" width="800" alt="create_leetcode_url.js writes a LeetCode company page address for the company, difficulty and time range you choose.">
+  </picture>
+</p>
 
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![LeetCode](https://img.shields.io/badge/-LeetCode-FF4B00?style=flat-square&logo=leetcode&logoColor=white)
+<p>
+  <a href="create_leetcode_url.js"><img src="https://img.shields.io/badge/JavaScript-code-DDD7F4?style=flat-square&labelColor=211B42&logo=javascript&logoColor=DDD7F4" alt="Written in JavaScript"></a>
+  <a href="https://leetcode.com/"><img src="https://img.shields.io/badge/LeetCode-company%20pages-DDD7F4?style=flat-square&labelColor=211B42&logo=leetcode&logoColor=DDD7F4" alt="Builds LeetCode company page addresses"></a>
+  <a href="test"><img src="https://img.shields.io/badge/Node.js-tests-DDD7F4?style=flat-square&labelColor=211B42&logo=nodedotjs&logoColor=DDD7F4" alt="Tested with Node.js"></a>
+  <a href=".flox/env/manifest.toml"><img src="https://img.shields.io/badge/Flox-dev%20env-DDD7F4?style=flat-square&labelColor=211B42" alt="Developed and checked with Flox"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/PolyForm%20Shield%201.0.0-license-DDD7F4?style=flat-square&labelColor=211B42" alt="PolyForm Shield 1.0.0 license"></a>
+</p>
 
 ![Example](/images/example.png)
 
