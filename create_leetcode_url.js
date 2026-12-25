@@ -2,14 +2,14 @@
 // You can run this code in the browser console by visiting the LeetCode company page and pasting the code in the console.
 // Please ensure that you have LeetCode Premium access to view the company-specific problems.
 //
-// Visit https://leetcode.com/company/[COMPANY]/?favoriteSlug=[COMPANY]-[TIMEFRAME]s&difficulty=[DIFFICULTY] to view the problems.
+// Visit https://leetcode.com/company/[COMPANY]/?favoriteSlug=[COMPANY]-[TIMEFRAME]&difficulty=[DIFFICULTY] to view the problems.
 // This URL template allows users to access LeetCode problems specifically categorized by company.
 //
 // Breakdown of the URL:
 // - Base URL: https://leetcode.com/company/
 // - [COMPANY]: Placeholder to be replaced with the actual company name (e.g., google, microsoft, amazon).
 // - Query Parameters:
-//   - favoriteSlug=[COMPANY]-[TIMEFRAME]: Indicates a set of favorite problems for the specified company over the last (last-30-days, 3-months, 6-months, etc).
+//   - favoriteSlug=[COMPANY]-[TIMEFRAME]: Indicates a set of favorite problems for the specified company over the last (thirty-days, three-months, six-months, etc).
 //   - difficulty=[DIFFICULTY]: Specifies the difficulty levels of the problems to display (either Medium, Easy, Hard).
 //
 // Example: For the Top 50 Most Recently Asked Questions at Microsoft in the last 6 months, the URL would be:
