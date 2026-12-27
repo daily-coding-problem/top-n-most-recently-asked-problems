@@ -10,11 +10,11 @@
 </p>
 
 <p>
-  <a href="create_leetcode_url.js"><img src="https://img.shields.io/badge/JavaScript-code-DDD7F4?style=flat-square&labelColor=211B42&logo=javascript&logoColor=DDD7F4" alt="Written in JavaScript"></a>
-  <a href="create_leetcode_url.js"><img src="https://img.shields.io/badge/LeetCode-company%20pages-DDD7F4?style=flat-square&labelColor=211B42&logo=leetcode&logoColor=DDD7F4" alt="Builds LeetCode company page addresses"></a>
-  <a href="test"><img src="https://img.shields.io/badge/Node.js-tests-DDD7F4?style=flat-square&labelColor=211B42&logo=nodedotjs&logoColor=DDD7F4" alt="Tested with Node.js"></a>
-  <a href=".flox/env/manifest.toml"><img src="https://img.shields.io/badge/Flox-dev%20env-DDD7F4?style=flat-square&labelColor=211B42" alt="Developed and checked with Flox"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/PolyForm%20Shield%201.0.0-license-DDD7F4?style=flat-square&labelColor=211B42" alt="PolyForm Shield 1.0.0 license"></a>
+  <a href="create_leetcode_url.js"><img src="https://img.shields.io/badge/JavaScript-code-FFCDB8?style=flat-square&labelColor=17121F&logo=javascript&logoColor=FFCDB8" alt="Written in JavaScript"></a>
+  <a href="create_leetcode_url.js"><img src="https://img.shields.io/badge/LeetCode-company%20pages-FFCDB8?style=flat-square&labelColor=17121F&logo=leetcode&logoColor=FFCDB8" alt="Builds LeetCode company page addresses"></a>
+  <a href="test"><img src="https://img.shields.io/badge/Node.js-tests-FFCDB8?style=flat-square&labelColor=17121F&logo=nodedotjs&logoColor=FFCDB8" alt="Tested with Node.js"></a>
+  <a href=".flox/env/manifest.toml"><img src="https://img.shields.io/badge/Flox-dev%20env-FFCDB8?style=flat-square&labelColor=17121F" alt="Developed and checked with Flox"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/PolyForm%20Shield%201.0.0-license-FFCDB8?style=flat-square&labelColor=17121F" alt="PolyForm Shield 1.0.0 license"></a>
 </p>
 
 ![Example](/images/example.png)
